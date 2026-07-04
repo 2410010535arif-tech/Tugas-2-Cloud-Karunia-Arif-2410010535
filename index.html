@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>🌤 Weather Dashboard</h1>
+
+            <p>
+                Dashboard Cuaca Modern
+            </p>
+
+        </div>
+
+        <div class="clock-card">
+
+            <h2 id="clock">
+                00:00:00
+            </h2>
+
+            <p id="date">
+                Minggu, 1 Januari 2026
+            </p>
+
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Masukkan nama kota...">
+
+            <button id="searchBtn">
+
+                Cari
+
+            </button>
+
+        </div>
+
+        <div class="weather-card">
+
+            <div class="weather-icon">
+
+                ☀️
+
+            </div>
+
+            <h2 id="cityName">
+
+                Jakarta
+
+            </h2>
+
+            <div class="temperature">
+
+                <span id="temperature">
+
+                    --
+
+                </span>
+
+                °C
+
+            </div>
+
+            <div class="description" id="description">
+
+                Menunggu pencarian...
+
+            </div>
+
+            <div class="weather-grid">
+
+                <div class="item">
+
+                    <h3>Kelembapan</h3>
+
+                    <p id="humidity">
+
+                        --
+
+                    </p>
+
+                </div>
+
+                <div class="item">
+
+                    <h3>Angin</h3>
+
+                    <p id="wind">
+
+                        --
+
+                    </p>
+
+                </div>
+
+                <div class="item">
+
+                    <h3>Latitude</h3>
+
+                    <p id="lat">
+
+                        --
+
+                    </p>
+
+                </div>
+
+                <div class="item">
+
+                    <h3>Longitude</h3>
+
+                    <p id="lon">
+
+                        --
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+
+            © 2026 Dashboard Cuaca 
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
